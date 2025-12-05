@@ -1,0 +1,12 @@
+<h2>📘 Student Blockchain</h2>
+<ul>
+    {% for block in chain %}
+    <li>
+        <strong>Block #{{ block.index }}</strong><br>
+        Student: {{ block.student_data }}<br>
+        Hash: {{ block.hash }}<br>
+        Previous Hash: {{ block.previous_hash }}<br>
+        Timestamp: {{ block.timestamp }}
+    </li><br>
+    {% endfor %}
+</ul>
